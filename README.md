@@ -102,8 +102,7 @@ The interactive dashboard includes all 814 mutual fund schemes.
 
 The following screenshots showcase the Power BI dashboard and its visual insights.
 
-![Dashboard Overview](screenshots/Screenshot(2383))
-
+![Dashboard Overview](dashboard_overview.png)
 
 
 
